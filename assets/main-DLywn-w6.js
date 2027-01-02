@@ -1,4 +1,4 @@
-import{d as to}from"./boot-D4pJ00Og.js";const pa=document.documentElement.lang==="ru",n2=pa?"../":"./",i2=pa?"../media/ru":"./media";/**
+import{d as to}from"./boot-D7_e1mW6.js";const pa=document.documentElement.lang==="ru",n2=pa?"../":"./",i2=pa?"../media/ru":"./media";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
